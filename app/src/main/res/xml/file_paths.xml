@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="audio_files" path="tts_audio/" />
+    <cache-path name="cache_files" path="tts_audio/" />
+    <external-files-path name="external_files" path="." />
+</paths>

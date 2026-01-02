@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="27"
+        android:translateY="27">
+        <!-- Book icon -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M18,2H14c-1.1,0 -2,0.9 -2,2v16c0,1.1 0.9,2 2,2h4c1.1,0 2,-0.9 2,-2V4c0,-1.1 -0.9,-2 -2,-2zM18,20h-4V4h4V20z"/>
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M32,2h-8c-1.1,0 -2,0.9 -2,2v16c0,1.1 0.9,2 2,2h8c1.1,0 2,-0.9 2,-2V4c0,-1.1 -0.9,-2 -2,-2zM32,20h-8V4h8V20z"/>
+        <!-- Audio wave -->
+        <path
+            android:fillColor="#03DAC5"
+            android:pathData="M40,12h4v8h-4zM46,8h4v16h-4zM52,14h4v4h-4z"/>
+    </group>
+</vector>
